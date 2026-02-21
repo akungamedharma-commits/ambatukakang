@@ -1,0 +1,69 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color:rgb(55, 55, 227);
+}
+
+.navbarito {
+    background-color: rgb(30, 30, 125);
+    width: 100%;
+    height: 10vh;
+}
+
+.ulnav {
+    display: flex;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.linav {
+    list-style-type: none;
+    padding: 20px;
+    margin: 5px;
+    color: #ffffff;
+    font-size: 30px;
+}
+
+.linav:hover {
+    background-color: black;
+    transition: .2s ease-in-out;
+    transition-delay: .1s;
+    border-radius: 9px;
+}
+
+.anav {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.kontenchuaks {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgchuaks {
+    width: 100vw;
+    height: 70vh;
+}
+
+
+
+.kakier {
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+    
+}
+
+.kakitext {
+    font-size: 30px;
+}
